@@ -1,0 +1,9 @@
+services:
+  backend:
+    image: ste/backend
+    container_name: ste-backend
+    ports:
+      - "3000:3000"
+    working_dir: /app
+    environment:
+      NODE_ENV: production

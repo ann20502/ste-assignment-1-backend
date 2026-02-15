@@ -1,0 +1,11 @@
+.vscode
+build
+node_modules
+.editorconfig
+.env
+.env.*
+.eslintignore
+.eslintrc.js
+compose.yaml
+Dockerfile
+README.md
